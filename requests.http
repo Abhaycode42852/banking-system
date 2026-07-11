@@ -1,0 +1,13 @@
+### Create Account
+
+POST http://localhost:8080/api/v1/accounts
+Content-Type: application/json
+
+{
+    "name": "Abhay Singh",
+    "email": "abhay@example.com"
+}
+
+###
+
+GET http://localhost:8080/api/v1/accounts/REPLACE_ACCOUNT_ID

@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "rest-client": {
+      "type": "stdio",
+      "command": "C:\\Users\\abhay\\PycharmProjects\\Microsoft VS Code\\Microsoft VS Code\\Code.exe",
+      "args": [
+        "c:\\Users\\abhay\\.vscode\\extensions\\johncole.restclient-mcp-1.5.0\\dist\\mcp-server.mjs"
+      ],
+      "cwd": "c:\\Users\\abhay\\.vscode\\extensions\\johncole.restclient-mcp-1.5.0"
+    }
+  }
+}
